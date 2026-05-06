@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Applicant Registration</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+<h2>Register Applicant</h2>
+
+<form id="applicantForm">
+    <label for="first_name">First Name:</label>
+    <input type="text" placeholder="First Name" id="first_name" required><br><br>
+
+    <label for="last_name">Last Name:</label>
+    <input type="text" placeholder="Last Name" id="last_name" required><br><br>
+
+    <label for="national_id">National ID:</label>
+    <input type="text" placeholder="National ID" id="national_id" required><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" placeholder="Email" id="email" required><br><br>
+
+    <label for="phone_number">Phone Number:</label>
+    <input type="text" placeholder="Phone Number" id="phone_number" required><br><br>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" required>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select><br><br>
+
+    <label for="county">County:</label>
+    <input type="text" placeholder="County" id="county" required><br><br>
+
+    <label for="date_of_birth">Date of Birth:</label>
+    <input type="date" id="date_of_birth" required><br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" placeholder="Password" id="password" required><br><br>
+
+    <label for="is_disabled">Disabled:</label>
+    <select id="is_disabled" required>
+        <option value="No">No</option>
+        <option value="No">Yes</option>
+    </select><br><br>
+
+    <label for="is_single_parent">Single Parent:</label>
+    <select id="is_single_parent" required>
+        <option value="No">No</option>
+        <option value="Yes">Yes</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+</form>
+
+<p id="message"></p>
+
+<script src="register.js"></script>
+
+</body>
+</html>

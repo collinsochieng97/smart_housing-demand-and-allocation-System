@@ -1,0 +1,101 @@
+body {
+    background: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.header {
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+/* DASHBOARD HEADER */
+.dashboard {
+    margin-top: 40px;
+}
+
+.dashboard__header h2 {
+    font-weight: bold;
+}
+
+.dashboard__header p {
+    color: gray;
+}
+
+/* STATS */
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.stat-card.pending {
+    border-left: 5px solid orange;
+}
+
+.stat-card.approved {
+    border-left: 5px solid green;
+}
+
+.stat-card.rejected {
+    border-left: 5px solid red;
+}
+
+/* APPLICATION CARDS */
+.applications {
+    margin-top: 30px;
+}
+
+.app-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.app-card__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* STATUS */
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status.approved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status.rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.app-card__body {
+    margin-top: 10px;
+    color: #555;
+}
+
+.app-card__actions {
+    margin-top: 15px;
+}

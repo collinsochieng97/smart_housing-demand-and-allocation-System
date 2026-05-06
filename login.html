@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Applicant Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Link to the same CSS as your registration form for consistency -->
+    <link rel="stylesheet" href="register.css">
+    <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+
+<h2>Applicant Login</h2>
+
+<form id="loginForm" autocomplete="on">
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Email" required autocomplete="email">
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" placeholder="Password" required autocomplete="current-password">
+
+    <button type="submit">Login</button>
+</form>
+
+<p id="message"></p>
+
+<script src="login.js"></script>
+
+</body>
+</html>
